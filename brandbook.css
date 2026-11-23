@@ -42,8 +42,34 @@ html {
 body {
   background: radial-gradient(circle at 50% 0%, #EFEAE0 0%, #DFD8CA 100%);
   min-height: 100vh;
-  overflow-x: hidden;
+  overflow-x: clip;
+  overflow-y: visible;
   line-height: 1.75;
+}
+
+@media (max-width: 768px) {
+  .bb-topbar-inner {
+    flex-wrap: wrap !important;
+    row-gap: 0.35rem;
+  }
+  .bb-topbar-inner .navbar-start-group {
+    order: 1;
+  }
+  .bb-topbar-inner .navbar-lms-cta {
+    order: 2;
+    font-size: 0.64rem;
+    padding: 0.22rem 0.62rem;
+  }
+  .bb-topbar-inner .bb-chapter-nav {
+    order: 3;
+    flex: 0 0 100%;
+    width: 100%;
+    border-top: 1px solid rgba(24, 90, 89, 0.12);
+    padding-top: 0.28rem;
+  }
+  section[data-bb-chapter] {
+    scroll-margin-top: 104px;
+  }
 }
 
 img {

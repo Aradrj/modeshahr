@@ -118,6 +118,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Vazirmatn:wght@400;500;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="brandbook.css">
+  <link rel="stylesheet" href="nav-menu.css">
 </head>
 <body>
   <div class="bb-progress-track" aria-hidden="true">
@@ -127,10 +128,48 @@
   <!-- نوار ناوبری بالای برندبوک -->
   <header class="bb-topbar">
     <div class="bb-topbar-inner">
-      <a href="index.html" class="bb-brand-link" aria-label="بازگشت به صفحه اصلی آکادمی مدشهر">
+      <div class="navbar-start-group">
+        <div class="nav-more-wrap" data-nav-more-wrap>
+          <button type="button" class="nav-more-btn" data-nav-more-btn aria-haspopup="true" aria-expanded="false" aria-label="منوی دسته‌بندی صفحات مدشهر" title="فهرست صفحات مدشهر">
+            <span class="nav-more-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+          </button>
+          <div class="nav-more-dropdown" data-nav-more-dropdown aria-hidden="true" role="menu">
+            <div class="nav-more-header">
+              <span class="nav-more-title">صفحات آکادمی مدشهر</span>
+              <span class="nav-more-en" lang="en" dir="ltr">MODESHAHR</span>
+            </div>
+            <div class="nav-more-group">
+              <span class="nav-more-group-label">صفحه اصلی و دوره‌ها</span>
+              <ul class="nav-more-list">
+                <li><a href="index.html" class="nav-more-link"><span>صفحه اصلی آکادمی</span><span class="nav-more-link-sub">خانه</span></a></li>
+                <li><a href="courses.html" class="nav-more-link"><span>معرفی دوره‌های تخصصی</span><span class="nav-more-link-sub">آنلاین و آفلاین</span></a></li>
+                <li><a href="advantages.html" class="nav-more-link"><span>مزیت‌های دوره‌های ما</span><span class="nav-more-link-sub">چرا مدشهر؟</span></a></li>
+                <li><a href="https://lms.shahrtashacademy.com/" target="_blank" rel="noopener noreferrer" class="nav-more-link"><span>سامانه آموزش</span><span class="nav-more-link-sub">آکادمی شهرتاش ↗</span></a></li>
+              </ul>
+            </div>
+            <div class="nav-more-divider" aria-hidden="true"></div>
+            <div class="nav-more-group">
+              <span class="nav-more-group-label">آثار و گالری</span>
+              <ul class="nav-more-list">
+                <li><a href="students.html" class="nav-more-link"><span>نمونه کار دانشجویان</span><span class="nav-more-link-sub">طراحی + AI</span></a></li>
+                <li><a href="runway.html" class="nav-more-link"><span>کلکسیون نمونه آثار مدشهر</span><span class="nav-more-link-sub">Runway</span></a></li>
+              </ul>
+            </div>
+            <div class="nav-more-divider" aria-hidden="true"></div>
+            <div class="nav-more-group">
+              <span class="nav-more-group-label">برند و راهنما</span>
+              <ul class="nav-more-list">
+                <li><a href="brandbook.html" class="nav-more-link is-current"><span>برندبوک رسمی مدشهر</span><span class="nav-more-link-sub">Brand Book</span></a></li>
+                <li><a href="faq.html" class="nav-more-link"><span>سوالات متداول</span><span class="nav-more-link-sub">پرسش و پاسخ</span></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <a href="index.html" class="bb-brand-link" aria-label="بازگشت به صفحه اصلی آکادمی مدشهر">
         <img src="logo.png" alt="لوگوی آکادمی مدشهر (MODESHAHR)" width="660" height="546" decoding="async" />
         <span class="bb-brand-title" lang="en" dir="ltr">MODESHAHR</span>
       </a>
+      </div>
 
       <nav class="bb-breadcrumb" aria-label="مسیر صفحه">
         <a href="index.html">خانه</a>
@@ -151,7 +190,7 @@
         <a href="#bb-experience">تجربه دیجیتال</a>
       </nav>
 
-      <a href="index.html" class="bb-home-btn">بازگشت به سایت اصلی ↗</a>
+      <a href="https://lms.shahrtashacademy.com/" target="_blank" rel="noopener noreferrer" class="navbar-lms-cta"><span>سامانه آموزش</span><span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
@@ -954,27 +993,20 @@
           </p>
           <div class="footer-cta-row">
             <a href="https://lms.shahrtashacademy.com/" target="_blank" rel="noopener noreferrer" class="footer-academy-main-link">
-              <span>✦ ورود به سایت اصلی و سامانه آموزش و ثبت‌نام (آکادمی شهرتاش)</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-            <a href="runway.html" class="footer-brandbook-link" title="مشاهده کلکسیون نمونه آثار طراحی لباس آکادمی مدشهر">
-              <span>✦ کلکسیون نمونه آثار مدشهر</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-            <a href="index.html" class="footer-brandbook-link" title="بازگشت به صفحه اصلی آکادمی طراحی لباس دیجیتال مدشهر">
-              <span>✦ صفحه اصلی آکادمی مدشهر</span>
+              <span>✦ ورود به سامانه آموزش (آکادمی شهرتاش)</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
 
         <div class="footer-links-col">
-          <span class="footer-col-heading">دسترسی سریع به صفحات مدشهر</span>
+          <span class="footer-col-heading">دسترسی سریع به فصل‌های برندبوک</span>
           <ul class="footer-nav-list">
-            <li><a href="index.html" class="footer-jump-btn">صفحه اصلی آکادمی مدشهر</a></li>
-            <li><a href="runway.html" class="footer-jump-btn">نمونه آثار طراحی لباس مدشهر ↗</a></li>
-            <li><a href="brandbook.html" class="footer-jump-btn">برندبوک رسمی مدشهر (Brand Book)</a></li>
-            <li><a href="https://lms.shahrtashacademy.com/" target="_blank" rel="noopener noreferrer" class="footer-jump-btn">سامانه آموزش و ثبت‌نام دوره‌ها ↗</a></li>
+            <li><a href="#bb-story" class="footer-jump-btn">داستان ما و فلسفه برند</a></li>
+            <li><a href="#bb-dna" class="footer-jump-btn">DNA برند مدشهر</a></li>
+            <li><a href="#bb-colors" class="footer-jump-btn">پالت رنگ و تایپوگرافی</a></li>
+            <li><a href="#bb-anatomy" class="footer-jump-btn">آناتومی و اصول لوگو</a></li>
+            <li><a href="#bb-experience" class="footer-jump-btn">تجربه دیجیتال برند</a></li>
           </ul>
         </div>
 
@@ -1031,5 +1063,6 @@
   </div>
 
   <script src="brandbook.js" defer></script>
+  <script src="nav-menu.js"></script>
 </body>
 </html>

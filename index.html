@@ -54,211 +54,195 @@
 
   <!-- Structured Data (JSON-LD Graph for SEO, AEO, GEO & AGO) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "EducationalOrganization",
-        "@id": "https://modeshahr.ir/#organization",
-        "name": "MODESHAHR | آکادمی طراحی لباس دیجیتال مدشهر",
-        "alternateName": [
-          "MODESHAHR",
-          "مدشهر",
-          "مدِشهر",
-          "آکادمی مدشهر",
-          "Modeshahr Digital Fashion Design Academy",
-          "آکادمی شهرتاش",
-          "موسسه طراحی لباس نوآوران پوشش شهرتاش"
-        ],
-        "url": "https://modeshahr.ir/",
-        "logo": {
-          "@type": "ImageObject",
-          "@id": "https://modeshahr.ir/#logo",
-          "url": "https://modeshahr.ir/logo.png",
-          "contentUrl": "https://modeshahr.ir/logo.png",
-          "width": 660,
-          "height": 546,
-          "caption": "لوگوی رسمی آکادمی طراحی لباس دیجیتال مدشهر (MODESHAHR)"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://modeshahr.ir/#organization",
+      "name": "MODESHAHR | آکادمی طراحی لباس دیجیتال مدشهر",
+      "alternateName": [
+        "MODESHAHR",
+        "مدشهر",
+        "مدِشهر",
+        "آکادمی مدشهر",
+        "Modeshahr Digital Fashion Design Academy",
+        "آکادمی شهرتاش",
+        "موسسه طراحی لباس نوآوران پوشش شهرتاش"
+      ],
+      "url": "https://modeshahr.ir/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://modeshahr.ir/#logo",
+        "url": "https://modeshahr.ir/logo.png",
+        "contentUrl": "https://modeshahr.ir/logo.png",
+        "width": 660,
+        "height": 546,
+        "caption": "لوگوی رسمی آکادمی طراحی لباس دیجیتال مدشهر (MODESHAHR)"
+      },
+      "image": "https://modeshahr.ir/assets/images/stage0_coll.jpg",
+      "description": "آکادمی تخصصی طراحی لباس دیجیتال مدشهر (MODESHAHR)؛ پیشگام در آموزش اصول تخصصی طراحی مد، ترسیم و تصویرسازی دیجیتال با قلم نوری و استفاده از فناوری‌های هوش مصنوعی همگام با استانداردهای جهانی.",
+      "slogan": "باور ها همیشه با ایده های جدید در مد تغییر میکند",
+      "knowsLanguage": [
+        "fa",
+        "en"
+      ],
+      "founder": {
+        "@id": "https://modeshahr.ir/#shahrtash-razmjou"
+      },
+      "member": [
+        {
+          "@id": "https://modeshahr.ir/#mahnaz-zakipour"
         },
-        "image": "https://modeshahr.ir/assets/images/stage0_coll.jpg",
-        "description": "آکادمی تخصصی طراحی لباس دیجیتال مدشهر (MODESHAHR)؛ پیشگام در آموزش اصول تخصصی طراحی مد، ترسیم و تصویرسازی دیجیتال با قلم نوری و استفاده از فناوری‌های هوش مصنوعی همگام با استانداردهای جهانی.",
-        "slogan": "باور ها همیشه با ایده های جدید در مد تغییر میکند",
-        "knowsLanguage": ["fa", "en"],
-        "founder": { "@id": "https://modeshahr.ir/#shahrtash-razmjou" },
-        "member": [
-          { "@id": "https://modeshahr.ir/#mahnaz-zakipour" },
-          { "@id": "https://modeshahr.ir/#shahrtash-razmjou" },
-          { "@id": "https://modeshahr.ir/#mehrtash-razmjou" }
-        ],
-        "sameAs": [
-          "https://lms.shahrtashacademy.com/",
-          "https://www.instagram.com/modeshahr",
-          "https://www.facebook.com/share/1EDU81y6yS/",
-          "https://t.me/modeshahr",
-          "https://wa.me/989212476842"
-        ],
-        "contactPoint": [
+        {
+          "@id": "https://modeshahr.ir/#shahrtash-razmjou"
+        },
+        {
+          "@id": "https://modeshahr.ir/#mehrtash-razmjou"
+        }
+      ],
+      "sameAs": [
+        "https://lms.shahrtashacademy.com/",
+        "https://www.instagram.com/modeshahr",
+        "https://www.facebook.com/share/1EDU81y6yS/",
+        "https://t.me/modeshahr",
+        "https://wa.me/989212476842"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "telephone": "+98-921-247-6842",
+          "url": "https://lms.shahrtashacademy.com/",
+          "availableLanguage": [
+            "fa"
+          ]
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "محورهای آموزشی آکادمی طراحی لباس دیجیتال مدشهر (MODESHAHR)",
+        "itemListElement": [
           {
-            "@type": "ContactPoint",
-            "contactType": "customer support",
-            "telephone": "+98-921-247-6842",
+            "@type": "Service",
+            "@id": "https://modeshahr.ir/#service-digital-fashion",
+            "name": "آموزش تخصصی طراحی لباس دیجیتال و توسعه کلکسیون",
+            "serviceType": "Digital Fashion Design Education",
+            "provider": {
+              "@id": "https://modeshahr.ir/#organization"
+            },
             "url": "https://lms.shahrtashacademy.com/",
-            "availableLanguage": ["fa"]
-          }
-        ],
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "محورهای آموزشی آکادمی طراحی لباس دیجیتال مدشهر (MODESHAHR)",
-          "itemListElement": [
-            {
-              "@type": "Service",
-              "@id": "https://modeshahr.ir/#service-digital-fashion",
-              "name": "آموزش تخصصی طراحی لباس دیجیتال و توسعه کلکسیون",
-              "serviceType": "Digital Fashion Design Education",
-              "provider": { "@id": "https://modeshahr.ir/#organization" },
-              "url": "https://lms.shahrtashacademy.com/",
-              "description": "آموزش جامع طراحی لباس دیجیتال از ایده و اتود اولیه تا آماده‌سازی شیت‌های فنی، مودبردها و پورتفولیوهای استاندارد بین‌المللی برای ارائه به دانشگاه‌ها و برندهای صنعت مد."
+            "description": "آموزش جامع طراحی لباس دیجیتال از ایده و اتود اولیه تا آماده‌سازی شیت‌های فنی، مودبردها و پورتفولیوهای استاندارد بین‌المللی برای ارائه به دانشگاه‌ها و برندهای صنعت مد."
+          },
+          {
+            "@type": "Service",
+            "@id": "https://modeshahr.ir/#service-digital-stylus",
+            "name": "آموزش تصویرسازی مد و طراحی لباس با قلم نوری (قلم دیجیتال)",
+            "serviceType": "Digital Stylus Fashion Illustration",
+            "provider": {
+              "@id": "https://modeshahr.ir/#organization"
             },
-            {
-              "@type": "Service",
-              "@id": "https://modeshahr.ir/#service-digital-stylus",
-              "name": "آموزش تصویرسازی مد و طراحی لباس با قلم نوری (قلم دیجیتال)",
-              "serviceType": "Digital Stylus Fashion Illustration",
-              "provider": { "@id": "https://modeshahr.ir/#organization" },
-              "url": "https://lms.shahrtashacademy.com/",
-              "description": "آموزش عملی کار با قلم دیجیتال شامل طراحی فیگور و آناتومی مد، ترسیم سیلوئت، رنگ‌شناسی، ایجاد بافت و متریال پارچه، سایه‌پردازی و نورپردازی دیجیتال."
+            "url": "https://lms.shahrtashacademy.com/",
+            "description": "آموزش عملی کار با قلم دیجیتال شامل طراحی فیگور و آناتومی مد، ترسیم سیلوئت، رنگ‌شناسی، ایجاد بافت و متریال پارچه، سایه‌پردازی و نورپردازی دیجیتال."
+          },
+          {
+            "@type": "Service",
+            "@id": "https://modeshahr.ir/#service-ai-fashion",
+            "name": "آموزش هوش مصنوعی در طراحی مد و لباس",
+            "serviceType": "AI in Fashion Design",
+            "provider": {
+              "@id": "https://modeshahr.ir/#organization"
             },
-            {
-              "@type": "Service",
-              "@id": "https://modeshahr.ir/#service-ai-fashion",
-              "name": "آموزش هوش مصنوعی در طراحی مد و لباس",
-              "serviceType": "AI in Fashion Design",
-              "provider": { "@id": "https://modeshahr.ir/#organization" },
-              "url": "https://lms.shahrtashacademy.com/",
-              "description": "آموزش بهره‌گیری از هوش مصنوعی برای پردازش سریع ایده‌ها، تولید پیشنهادهای بصری متنوع و تصویرسازی پیشرفته کلکسیون‌های مد با حفظ هویت و زیبایی‌شناسی طراح."
-            }
-          ]
-        }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://modeshahr.ir/#mahnaz-zakipour",
-        "name": "مهناز زکی‌پور",
-        "alternateName": ["مهناز زکیپور", "Mahnaz Zakipour"],
-        "jobTitle": "مدیر عامل و مدیر آموزش و محتوا",
-        "image": "https://modeshahr.ir/assets/images/board_mahnaz_zakipour.jpg",
-        "description": "مدیر عامل و مدیریت آموزش و محتوا در آکادمی طراحی و مد «مدِشهر» (۲۰۱۵ تا ۲۰۲۵)؛ دارای ۱۰ سال سابقه مدیریت، برنامه‌ریزی آموزشی، تولید محتوای تخصصی، مدیریت صفحات اجتماعی و مدیریت برگزاری نمایشگاه‌های تخصصی در حوزه مد و لباس.",
-        "worksFor": { "@id": "https://modeshahr.ir/#organization" }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://modeshahr.ir/#shahrtash-razmjou",
-        "name": "شهرتاش رزمجو",
-        "alternateName": ["Shahrtash Razmjou"],
-        "jobTitle": "موسس و عضو هیئت مدیره",
-        "image": "https://modeshahr.ir/assets/images/board_shahrtash_razmjou.jpg",
-        "description": "موسس و عضو هیئت مدیره آکادمی مدشهر با ۲۵ سال سابقه تدریس در دانشگاه‌های معتبر (علم و فرهنگ، الزهرا، جهاد دانشگاهی و واحدهای علمی-کاربردی) و ۱۸ سال سابقه اجرایی و مدیریتی در حوزه طراحی لباس. مدیرمسئول موسسه طراحی لباس «نوآوران پوشش شهرتاش» و مدیر گروه اسبق رشته طراحی لباس در دانشگاه علمی-کاربردی، داور و منتور جشنواره‌های بین‌المللی مد و لباس فجر و پیشگام در آموزش و برگزاری ورکشاپ‌های طراحی لباس با هوش مصنوعی و مد دیجیتال در ایران.",
-        "worksFor": { "@id": "https://modeshahr.ir/#organization" }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://modeshahr.ir/#mehrtash-razmjou",
-        "name": "مهرتاش رزمجو",
-        "alternateName": ["Mehrtash Razmjou"],
-        "jobTitle": "مشاور امور قراردادها",
-        "image": "https://modeshahr.ir/assets/images/board_mehrtash_razmjou.jpg",
-        "description": "مشاور امور قراردادها در آکادمی مدشهر با بیش از ۳۰ سال سابقه اجرایی، مدیریتی و مشاوره‌ای در حوزه‌های مدیریت پروژه، امور قراردادها، برندینگ و روابط عمومی. نایب رئیس هیئت مدیره شرکت «عمران پروژه غرب» با ۲۰ سال سابقه راهبری پروژه‌های عمرانی و دریافت تقدیرنامه از شرکت ملی گاز ایران، عضو هیئت مدیره و مدیر تبلیغات موسسه «نوآوران پوشش شهرتاش» با کسب عنوان غرفه و ورکشاپ منتخب در نهمین جشنواره بین‌المللی مد و لباس فجر، معامله‌گر، تحلیلگر و مدرس بازارهای مالی (فارکس و کریپتوکارنسی)، همراه با سابقه استادیاری در دانشگاه تهران و مربیگری و داوری رسمی فدراسیون بوکس.",
-        "worksFor": { "@id": "https://modeshahr.ir/#organization" }
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://modeshahr.ir/#website",
-        "url": "https://modeshahr.ir/",
-        "name": "مدشهر (MODESHAHR) | آکادمی طراحی لباس دیجیتال",
-        "alternateName": "MODESHAHR Digital Fashion Design Academy",
-        "inLanguage": "fa",
-        "publisher": { "@id": "https://modeshahr.ir/#organization" },
-        "creator": {
-          "@type": "Person",
-          "name": "Arad Razmjou (Vortex RJ Studio)",
-          "url": "https://vortexrjstudio.com",
-          "sameAs": [
-            "https://github.com/Aradrj",
-            "https://vortexrjstudio.com"
-          ]
-        }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://modeshahr.ir/#webpage",
-        "url": "https://modeshahr.ir/",
-        "name": "مدشهر (MODESHAHR) | آکادمی طراحی لباس دیجیتال و هوش مصنوعی",
-        "description": "آکادمی تخصصی طراحی لباس دیجیتال مدشهر (MODESHAHR)؛ آموزش حرفه‌ای تصویرسازی مد با قلم نوری، هوش مصنوعی و توسعه کلکسیون همگام با استانداردهای جهانی.",
-        "isPartOf": { "@id": "https://modeshahr.ir/#website" },
-        "about": { "@id": "https://modeshahr.ir/#organization" },
-        "primaryImageOfPage": { "@id": "https://modeshahr.ir/#logo" },
-        "inLanguage": "fa",
-        "datePublished": "2026-11-15",
-        "dateModified": "2026-11-16"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://modeshahr.ir/#faq",
-        "isPartOf": { "@id": "https://modeshahr.ir/#webpage" },
-        "inLanguage": "fa",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "آکادمی طراحی لباس دیجیتال مدشهر (MODESHAHR) چیست و چه هدفی دارد؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "مدشهر (MODESHAHR) آکادمی تخصصی آموزش طراحی لباس دیجیتال است که با تلفیق اصول بنیادین طراحی مد، ترسیم با قلم نوری و فناوری‌های هوش مصنوعی، نسل جدید طراحان لباس را برای خلق آثار حرفه‌ای، دقیق و همگام با استانداردهای صنعت مد جهانی پرورش می‌دهد."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "اعضای هیئت مدیره آکادمی طراحی و مد مدشهر چه کسانی هستند؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "اعضای هیئت مدیره آکادمی مدشهر عبارتند از: مهناز زکی‌پور (مدیر عامل و مدیر آموزش و محتوا با ۱۰ سال سابقه مدیریت و برنامه‌ریزی آموزشی)، شهرتاش رزمجو (موسس و عضو هیئت مدیره، مدیرمسئول موسسه طراحی لباس نوآوران پوشش شهرتاش با ۲۵ سال سابقه تدریس دانشگاهی و ۱۸ سال سابقه اجرایی و داوری جشنواره‌های مد و لباس فجر) و مهرتاش رزمجو (مشاور امور قراردادها با بیش از ۳۰ سال سابقه اجرایی و مدیریتی در امور قراردادها، مدیریت پروژه و برندینگ)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "چرا یادگیری طراحی لباس دیجیتال نسبت به روش‌های سنتی اهمیت دارد؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "طراحی لباس دیجیتال چهار مزیت کلیدی را برای طراحان فراهم می‌کند: ۱. آزادی در خلق، اصلاح و توسعه منعطف ایده‌ها؛ ۲. دقت و کنترل بالا در جزئیات خطوط، بافت‌ها و سایه‌پردازی؛ ۳. توسعه سریع‌تر کلکسیون‌های طراحی و بررسی ترکیب‌های رنگی؛ ۴. آماده‌سازی اسکیس‌ها، شیت‌های فنی، مودبردها و پورتفولیوهای استاندارد برای ارائه به دانشگاه‌ها و برندهای مد."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "در دوره‌های قلم دیجیتال مدشهر چه مهارت‌هایی آموزش داده می‌شود؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "در آموزش‌های قلم دیجیتال مدشهر (MODESHAHR)، هنرجویان مهارت‌های طراحی فیگور و آناتومی در تصویرسازی مد، ترسیم اسکیس و جزئیات تخصصی لباس، رنگ‌شناسی و ساخت پالت‌های رنگی، ایجاد بافت و متریال پارچه، سایه‌پردازی و نورپردازی دیجیتال، و آماده‌سازی طرح‌های نهایی را می‌آموزند."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "نقش هوش مصنوعی در طراحی مد و رویکرد آموزشی مدشهر چیست؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "در مدشهر، هوش مصنوعی به‌عنوان ابزاری برای پردازش سریع ایده‌ها، تولید پیشنهادهای بصری متنوع و گسترش ظرفیت خلاقانه طراح به کار می‌رود. فلسفه آموزشی ما بر تعادل میان مهارت انسانی و توانایی فناوری استوار است؛ به‌گونه‌ای که ابزارهای دیجیتال و الگوریتم‌های هوشمند در خدمت شناخت فرم، رنگ، تناسبات و زیبایی‌شناسی طراح قرار می‌گیرند."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "نحوه ورود به سامانه آموزش و ثبت‌نام دوره‌های مدشهر (آکادمی شهرتاش) چگونه است؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "علاقه‌مندان می‌توانند از طریق سامانه آموزش و ثبت‌نام آکادمی شهرتاش به نشانی lms.shahrtashacademy.com وارد دوره‌های تخصصی شوند یا از طریق شبکه‌های اجتماعی رسمی مدشهر در اینستاگرام، تلگرام و واتس‌اپ با مشاوران آکادمی در ارتباط باشند."
-            }
+            "url": "https://lms.shahrtashacademy.com/",
+            "description": "آموزش بهره‌گیری از هوش مصنوعی برای پردازش سریع ایده‌ها، تولید پیشنهادهای بصری متنوع و تصویرسازی پیشرفته کلکسیون‌های مد با حفظ هویت و زیبایی‌شناسی طراح."
           }
         ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://modeshahr.ir/#mahnaz-zakipour",
+      "name": "مهناز زکی‌پور",
+      "alternateName": [
+        "مهناز زکیپور",
+        "Mahnaz Zakipour"
+      ],
+      "jobTitle": "مدیر عامل و مدیر آموزش و محتوا",
+      "image": "https://modeshahr.ir/assets/images/board_mahnaz_zakipour.jpg",
+      "description": "مدیر عامل و مدیریت آموزش و محتوا در آکادمی طراحی و مد «مدِشهر» (۲۰۱۵ تا ۲۰۲۵)؛ دارای ۱۰ سال سابقه مدیریت، برنامه‌ریزی آموزشی، تولید محتوای تخصصی، مدیریت صفحات اجتماعی و مدیریت برگزاری نمایشگاه‌های تخصصی در حوزه مد و لباس.",
+      "worksFor": {
+        "@id": "https://modeshahr.ir/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://modeshahr.ir/#shahrtash-razmjou",
+      "name": "شهرتاش رزمجو",
+      "alternateName": [
+        "Shahrtash Razmjou"
+      ],
+      "jobTitle": "موسس و عضو هیئت مدیره",
+      "image": "https://modeshahr.ir/assets/images/board_shahrtash_razmjou.jpg",
+      "description": "موسس و عضو هیئت مدیره آکادمی مدشهر با ۲۵ سال سابقه تدریس در دانشگاه‌های معتبر (علم و فرهنگ، الزهرا، جهاد دانشگاهی و واحدهای علمی-کاربردی) و ۱۸ سال سابقه اجرایی و مدیریتی در حوزه طراحی لباس. مدیرمسئول موسسه طراحی لباس «نوآوران پوشش شهرتاش» و مدیر گروه اسبق رشته طراحی لباس در دانشگاه علمی-کاربردی، داور و منتور جشنواره‌های بین‌المللی مد و لباس فجر و پیشگام در آموزش و برگزاری ورکشاپ‌های طراحی لباس با هوش مصنوعی و مد دیجیتال در ایران.",
+      "worksFor": {
+        "@id": "https://modeshahr.ir/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://modeshahr.ir/#mehrtash-razmjou",
+      "name": "مهرتاش رزمجو",
+      "alternateName": [
+        "Mehrtash Razmjou"
+      ],
+      "jobTitle": "مشاور امور قراردادها",
+      "image": "https://modeshahr.ir/assets/images/board_mehrtash_razmjou.jpg",
+      "description": "مشاور امور قراردادها در آکادمی مدشهر با بیش از ۳۰ سال سابقه اجرایی، مدیریتی و مشاوره‌ای در حوزه‌های مدیریت پروژه، امور قراردادها، برندینگ و روابط عمومی. نایب رئیس هیئت مدیره شرکت «عمران پروژه غرب» با ۲۰ سال سابقه راهبری پروژه‌های عمرانی و دریافت تقدیرنامه از شرکت ملی گاز ایران، عضو هیئت مدیره و مدیر تبلیغات موسسه «نوآوران پوشش شهرتاش» با کسب عنوان غرفه و ورکشاپ منتخب در نهمین جشنواره بین‌المللی مد و لباس فجر، معامله‌گر، تحلیلگر و مدرس بازارهای مالی (فارکس و کریپتوکارنسی)، همراه با سابقه استادیاری در دانشگاه تهران و مربیگری و داوری رسمی فدراسیون بوکس.",
+      "worksFor": {
+        "@id": "https://modeshahr.ir/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://modeshahr.ir/#website",
+      "url": "https://modeshahr.ir/",
+      "name": "مدشهر (MODESHAHR) | آکادمی طراحی لباس دیجیتال",
+      "alternateName": "MODESHAHR Digital Fashion Design Academy",
+      "inLanguage": "fa",
+      "publisher": {
+        "@id": "https://modeshahr.ir/#organization"
+      },
+      "creator": {
+        "@type": "Person",
+        "name": "Arad Razmjou (Vortex RJ Studio)",
+        "url": "https://vortexrjstudio.com",
+        "sameAs": [
+          "https://github.com/Aradrj",
+          "https://vortexrjstudio.com"
+        ]
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://modeshahr.ir/#webpage",
+      "url": "https://modeshahr.ir/",
+      "name": "مدشهر (MODESHAHR) | آکادمی طراحی لباس دیجیتال و هوش مصنوعی",
+      "description": "آکادمی تخصصی طراحی لباس دیجیتال مدشهر (MODESHAHR)؛ آموزش حرفه‌ای تصویرسازی مد با قلم نوری، هوش مصنوعی و توسعه کلکسیون همگام با استانداردهای جهانی.",
+      "isPartOf": {
+        "@id": "https://modeshahr.ir/#website"
+      },
+      "about": {
+        "@id": "https://modeshahr.ir/#organization"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://modeshahr.ir/#logo"
+      },
+      "inLanguage": "fa",
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-23"
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -266,17 +250,55 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="nav-menu.css">
 </head>
 <body>
   <!-- نوار ناوبری بالا (Navigation Bar) -->
   <header class="site-navbar" id="siteNavbar">
     <div class="navbar-inner">
-      <button type="button" class="navbar-brand" data-jump-step="0" aria-label="بازگشت به ابتدای صفحه مدشهر (MODESHAHR)">
-        <img src="logo.png" alt="لوگوی رسمی آکادمی طراحی لباس دیجیتال مدشهر (MODESHAHR)" class="navbar-logo-img" width="660" height="546" decoding="async" />
-        <span class="navbar-brand-text" lang="en" dir="ltr">MODESHAHR</span>
-      </button>
-
-      <nav class="navbar-nav" aria-label="ناوبری بخش‌های سایت">
+      <div class="navbar-start-group">
+        <div class="nav-more-wrap" data-nav-more-wrap>
+          <button type="button" class="nav-more-btn" data-nav-more-btn aria-haspopup="true" aria-expanded="false" aria-label="منوی دسته‌بندی صفحات مدشهر" title="فهرست صفحات مدشهر">
+            <span class="nav-more-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+          </button>
+          <div class="nav-more-dropdown" data-nav-more-dropdown aria-hidden="true" role="menu">
+            <div class="nav-more-header">
+              <span class="nav-more-title">صفحات آکادمی مدشهر</span>
+              <span class="nav-more-en" lang="en" dir="ltr">MODESHAHR</span>
+            </div>
+            <div class="nav-more-group">
+              <span class="nav-more-group-label">صفحه اصلی و دوره‌ها</span>
+              <ul class="nav-more-list">
+                <li><a href="index.html" class="nav-more-link is-current"><span>صفحه اصلی آکادمی</span><span class="nav-more-link-sub">خانه</span></a></li>
+                <li><a href="courses.html" class="nav-more-link"><span>معرفی دوره‌های تخصصی</span><span class="nav-more-link-sub">آنلاین و آفلاین</span></a></li>
+                <li><a href="advantages.html" class="nav-more-link"><span>مزیت‌های دوره‌های ما</span><span class="nav-more-link-sub">چرا مدشهر؟</span></a></li>
+                <li><a href="https://lms.shahrtashacademy.com/" target="_blank" rel="noopener noreferrer" class="nav-more-link"><span>سامانه آموزش</span><span class="nav-more-link-sub">آکادمی شهرتاش ↗</span></a></li>
+              </ul>
+            </div>
+            <div class="nav-more-divider" aria-hidden="true"></div>
+            <div class="nav-more-group">
+              <span class="nav-more-group-label">آثار و گالری</span>
+              <ul class="nav-more-list">
+                <li><a href="students.html" class="nav-more-link"><span>نمونه کار دانشجویان</span><span class="nav-more-link-sub">طراحی + AI</span></a></li>
+                <li><a href="runway.html" class="nav-more-link"><span>کلکسیون نمونه آثار مدشهر</span><span class="nav-more-link-sub">Runway</span></a></li>
+              </ul>
+            </div>
+            <div class="nav-more-divider" aria-hidden="true"></div>
+            <div class="nav-more-group">
+              <span class="nav-more-group-label">برند و راهنما</span>
+              <ul class="nav-more-list">
+                <li><a href="brandbook.html" class="nav-more-link"><span>برندبوک رسمی مدشهر</span><span class="nav-more-link-sub">Brand Book</span></a></li>
+                <li><a href="faq.html" class="nav-more-link"><span>سوالات متداول</span><span class="nav-more-link-sub">پرسش و پاسخ</span></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="navbar-brand" data-jump-step="0" aria-label="بازگشت به ابتدای صفحه مدشهر (MODESHAHR)">
+          <img src="logo.png" alt="لوگوی رسمی آکادمی طراحی لباس دیجیتال مدشهر (MODESHAHR)" class="navbar-logo-img" width="660" height="546" decoding="async" />
+          <span class="navbar-brand-text" lang="en" dir="ltr">MODESHAHR</span>
+        </button>
+      </div>
+      <nav class="navbar-nav" aria-label="ناوبری بخش‌های صفحه اصلی">
         <ul class="navbar-links" id="navbarLinks">
           <li><button type="button" class="nav-step-btn active" data-nav-group="hero" data-jump-step="0">خانه</button></li>
           <li><button type="button" class="nav-step-btn" data-nav-group="stage0" data-jump-step="2">معرفی و رسالت</button></li>
@@ -284,13 +306,11 @@
           <li><button type="button" class="nav-step-btn" data-nav-group="stage2" data-jump-step="6">قلم دیجیتال</button></li>
           <li><button type="button" class="nav-step-btn" data-nav-group="stage3" data-jump-step="8">هوش مصنوعی</button></li>
           <li><button type="button" class="nav-step-btn" data-nav-group="footer" data-jump-step="10">هیئت مدیره و ارتباط</button></li>
-          <li><a href="runway.html" class="nav-step-btn" style="display:inline-block;text-decoration:none;" title="مشاهده کلکسیون نمونه آثار طراحی لباس مدشهر">نمونه آثار</a></li>
         </ul>
       </nav>
-
       <div class="navbar-meta-group">
-        <a href="https://lms.shahrtashacademy.com/" target="_blank" rel="noopener noreferrer" class="navbar-lms-cta" title="ورود به سامانه آموزش و ثبت‌نام آکادمی شهرتاش (MODESHAHR)">
-          <span>سامانه آموزش و ثبت‌نام</span>
+        <a href="https://lms.shahrtashacademy.com/" target="_blank" rel="noopener noreferrer" class="navbar-lms-cta" title="ورود به سامانه آموزش آکادمی شهرتاش (MODESHAHR)">
+          <span>سامانه آموزش</span>
           <span aria-hidden="true">↗</span>
         </a>
         <span class="navbar-step-badge" id="navStepBadge" lang="en" dir="ltr">STEP 01 / 11</span>
@@ -334,7 +354,7 @@
             </p>
             <a href="https://lms.shahrtashacademy.com/" target="_blank" rel="noopener noreferrer" class="hero-academy-cta">
               <span class="cta-gold-star" aria-hidden="true">✦</span>
-              <span>ورود به سایت اصلی، دوره‌های آموزشی و ثبت‌نام (آکادمی شهرتاش)</span>
+              <span>ورود به سامانه آموزش (آکادمی شهرتاش)</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -839,29 +859,21 @@
               </p>
               <div class="footer-cta-row">
                 <a href="https://lms.shahrtashacademy.com/" target="_blank" rel="noopener noreferrer" class="footer-academy-main-link">
-                  <span>✦ ورود به سایت اصلی و سامانه آموزش و ثبت‌نام (آکادمی شهرتاش)</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <a href="brandbook.html" class="footer-brandbook-link" title="مشاهده برندبوک رسمی و هویت بصری آکادمی مدشهر">
-                  <span>✦ برندبوک رسمی مدشهر (Brand Book)</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <a href="runway.html" class="footer-brandbook-link" title="مشاهده کلکسیون نمونه آثار طراحی لباس آکادمی مدشهر">
-                  <span>✦ کلکسیون نمونه آثار مدشهر</span>
+                  <span>✦ ورود به سامانه آموزش (آکادمی شهرتاش)</span>
                   <span aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>
 
             <div class="footer-links-col">
-              <span class="footer-col-heading">دسترسی سریع به سرفصل‌ها</span>
+              <span class="footer-col-heading">دسترسی سریع به سرفصل‌های این صفحه</span>
               <ul class="footer-nav-list">
+                
                 <li><button type="button" class="footer-jump-btn" data-jump-step="2">معرفی آکادمی و رسالت</button></li>
                 <li><button type="button" class="footer-jump-btn" data-jump-step="4">چرا طراحی لباس دیجیتال؟</button></li>
                 <li><button type="button" class="footer-jump-btn" data-jump-step="6">قلم دیجیتال و خلاقیت</button></li>
                 <li><button type="button" class="footer-jump-btn" data-jump-step="8">هوش مصنوعی در طراحی مد</button></li>
-                <li><a href="brandbook.html" class="footer-jump-btn footer-brandbook-nav-link">برندبوک رسمی مدشهر (Brand Book) ↗</a></li>
-                <li><a href="runway.html" class="footer-jump-btn footer-brandbook-nav-link">نمونه آثار طراحی لباس مدشهر ↗</a></li>
+                <li><button type="button" class="footer-jump-btn" data-jump-step="10">هیئت مدیره آکادمی مدشهر</button></li>
               </ul>
             </div>
 
@@ -955,27 +967,6 @@
               <p class="interior-paragraph">ایجاد بستری پیشرو برای آموزش و توسعه طراحی لباس دیجیتال، با تمرکز بر پیوند میان هنر، فناوری و نوآوری؛ بستری که در آن طراحان بتوانند استعدادهای خود را گسترش دهند، سبک شخصی خود را شکل دهند و با استانداردهای حرفه‌ای صنعت مد جهانی همگام شوند.</p>
             </div>
           </div>
-
-          <section class="interior-faq-card" aria-label="معرفی اعضای هیئت مدیره و پرسش‌های متداول آکادمی مدشهر">
-            <h4 class="interior-faq-heading">هیئت مدیره و پرسش‌های متداول آکادمی مدشهر (MODESHAHR)</h4>
-            <details class="interior-faq-item" open>
-              <summary class="interior-faq-q">اعضای هیئت مدیره آکادمی طراحی و مد مدشهر چه کسانی هستند؟</summary>
-              <div class="interior-faq-a">
-                <p>اعضای هیئت مدیره آکادمی مدشهر عبارتند از: مهناز زکی‌پور (مدیر عامل و مدیر آموزش و محتوا با ۱۰ سال سابقه مدیریت و برنامه‌ریزی آموزشی)، شهرتاش رزمجو (موسس و عضو هیئت مدیره، مدیرمسئول موسسه طراحی لباس نوآوران پوشش شهرتاش با ۲۵ سال سابقه تدریس دانشگاهی و ۱۸ سال سابقه اجرایی و داوری جشنواره‌های مد و لباس فجر) و مهرتاش رزمجو (مشاور امور قراردادها با بیش از ۳۰ سال سابقه اجرایی و مدیریتی در امور قراردادها، مدیریت پروژه و برندینگ).</p>
-                <p><strong>مهناز زکی‌پور (مدیر عامل):</strong> مدیر عامل و مدیریت آموزش و محتوا در آکادمی طراحی و مد "مدِشهر" (۲۰۱۵ تا ۲۰۲۵) — ۱۰ سال سابقه مدیریت، برنامه‌ریزی آموزشی، تولید محتوای تخصصی و مدیریت صفحات اجتماعی؛ مدیریت برگزاری نمایشگاه‌های تخصصی در حوزه مد و لباس.</p>
-                <p><strong>شهرتاش رزمجو (موسس و عضو هیئت مدیره):</strong> با ۲۵ سال سابقه تدریس در دانشگاه‌های معتبر (علم و فرهنگ، الزهرا، جهاد دانشگاهی و واحدهای علمی-کاربردی) و ۱۸ سال سابقه اجرایی و مدیریتی در حوزه طراحی لباس. مدیرمسئول موسسه طراحی لباس «نوآوران پوشش شهرتاش» و مدیر گروه اسبق رشته طراحی لباس در دانشگاه علمی-کاربردی، با سابقه داوری و منتورینگ در چندین دوره از جشنواره‌های بین‌المللی مد و لباس فجر و رویدادهای ملی. پیشگام در آموزش و برگزاری ورکشاپ‌های طراحی لباس با هوش مصنوعی و مد دیجیتال در ایران، همراه با سابقه مشاوره طراحی به برندها و حضور فعال در نمایشگاه‌های تخصصی داخلی.</p>
-                <p><strong>مهرتاش رزمجو (مشاور امور قراردادها):</strong> با بیش از ۳۰ سال سابقه اجرایی، مدیریتی و مشاوره‌ای در حوزه‌های مدیریت پروژه، امور قراردادها، برندینگ و روابط عمومی. نایب رئیس هیئت مدیره شرکت «عمران پروژه غرب» با ۲۰ سال سابقه راهبری پروژه‌های عمرانی و دریافت تقدیرنامه از شرکت ملی گاز ایران، و عضو هیئت مدیره و مدیر تبلیغات موسسه «نوآوران پوشش شهرتاش» با کسب عنوان غرفه و ورکشاپ منتخب در نهمین جشنواره بین‌المللی مد و لباس فجر. معامله‌گر، تحلیلگر و مدرس بازارهای مالی (فارکس و کریپتوکارنسی)، همراه با سابقه استادیاری در دانشگاه تهران و مربیگری و داوری رسمی فدراسیون بوکس.</p>
-              </div>
-            </details>
-            <details class="interior-faq-item">
-              <summary class="interior-faq-q">آکادمی طراحی لباس دیجیتال مدشهر (MODESHAHR) چیست و چه هدفی دارد؟</summary>
-              <p class="interior-faq-a">مدشهر (MODESHAHR) آکادمی تخصصی آموزش طراحی لباس دیجیتال است که با تلفیق اصول بنیادین طراحی مد، ترسیم با قلم نوری و فناوری‌های هوش مصنوعی، نسل جدید طراحان لباس را برای خلق آثار حرفه‌ای، دقیق و همگام با استانداردهای صنعت مد جهانی پرورش می‌دهد.</p>
-            </details>
-            <details class="interior-faq-item">
-              <summary class="interior-faq-q">نحوه ورود به سامانه آموزش و ثبت‌نام دوره‌های مدشهر (آکادمی شهرتاش) چگونه است؟</summary>
-              <p class="interior-faq-a">علاقه‌مندان می‌توانند از طریق سامانه آموزش و ثبت‌نام آکادمی شهرتاش به نشانی <a href="https://lms.shahrtashacademy.com/" target="_blank" rel="noopener noreferrer" class="interior-inline-link">lms.shahrtashacademy.com</a> وارد دوره‌های تخصصی شوند یا از طریق شبکه‌های اجتماعی رسمی مدشهر در اینستاگرام، تلگرام و واتس‌اپ با مشاوران آکادمی در ارتباط باشند.</p>
-            </details>
-          </section>
         </div>
 
         <!-- پنل کامل بخش ۲ (Stage 1): چرا طراحی لباس دیجیتال؟ -->
@@ -1008,14 +999,6 @@
               <p class="interior-paragraph">طراحی دیجیتال امکان آماده‌سازی اسکیس‌ها، شیت‌های فنی، مودبردها و پورتفولیوهای حرفه‌ای را فراهم می‌کند؛ خروجی‌هایی که برای ارائه به دانشگاه‌ها، برندها و فعالان صنعت مد اهمیت زیادی دارند.</p>
             </div>
           </div>
-
-          <section class="interior-faq-card" aria-label="پرسش متداول درباره اهمیت طراحی لباس دیجیتال">
-            <h4 class="interior-faq-heading">پرسش متداول درباره مزایای مد دیجیتال</h4>
-            <details class="interior-faq-item" open>
-              <summary class="interior-faq-q">چرا یادگیری طراحی لباس دیجیتال نسبت به روش‌های سنتی اهمیت دارد؟</summary>
-              <p class="interior-faq-a">طراحی لباس دیجیتال چهار مزیت کلیدی را برای طراحان فراهم می‌کند: ۱. آزادی در خلق، اصلاح و توسعه منعطف ایده‌ها؛ ۲. دقت و کنترل بالا در جزئیات خطوط، بافت‌ها و سایه‌پردازی؛ ۳. توسعه سریع‌تر کلکسیون‌های طراحی و بررسی ترکیب‌های رنگی؛ ۴. آماده‌سازی اسکیس‌ها، شیت‌های فنی، مودبردها و پورتفولیوهای استاندارد برای ارائه به دانشگاه‌ها و برندهای مد.</p>
-            </details>
-          </section>
         </div>
 
         <!-- پنل کامل بخش ۳ (Stage 2): قلم دیجیتال؛ امتداد خلاقیت طراح -->
@@ -1038,14 +1021,6 @@
               <li><span>اصلاح، توسعه و آماده‌سازی طرح‌های نهایی</span></li>
             </ul>
           </article>
-
-          <section class="interior-faq-card" aria-label="پرسش متداول درباره دوره‌های قلم دیجیتال">
-            <h4 class="interior-faq-heading">پرسش متداول درباره آموزش قلم دیجیتال</h4>
-            <details class="interior-faq-item" open>
-              <summary class="interior-faq-q">در دوره‌های قلم دیجیتال مدشهر چه مهارت‌هایی آموزش داده می‌شود؟</summary>
-              <p class="interior-faq-a">در آموزش‌های قلم دیجیتال مدشهر (MODESHAHR)، هنرجویان مهارت‌های طراحی فیگور و آناتومی در تصویرسازی مد، ترسیم اسکیس و جزئیات تخصصی لباس، رنگ‌شناسی و ساخت پالت‌های رنگی، ایجاد بافت و متریال پارچه، سایه‌پردازی و نورپردازی دیجیتال، و آماده‌سازی طرح‌های نهایی را می‌آموزند.</p>
-            </details>
-          </section>
         </div>
 
         <!-- پنل کامل بخش ۴ (Stage 3): هوش مصنوعی؛ افق تازه‌ای در طراحی مد -->
@@ -1069,14 +1044,6 @@
               <p class="interior-paragraph">Modeshahr؛ جایی برای پرورش نگاه خلاق، تسلط بر فناوری و ساخت آینده‌ای تازه در دنیای مد.</p>
             </div>
           </div>
-
-          <section class="interior-faq-card" aria-label="پرسش متداول درباره هوش مصنوعی در طراحی مد">
-            <h4 class="interior-faq-heading">پرسش متداول درباره هوش مصنوعی در طراحی لباس</h4>
-            <details class="interior-faq-item" open>
-              <summary class="interior-faq-q">نقش هوش مصنوعی در طراحی مد و رویکرد آموزشی مدشهر چیست؟</summary>
-              <p class="interior-faq-a">در مدشهر، هوش مصنوعی به‌عنوان ابزاری برای پردازش سریع ایده‌ها، تولید پیشنهادهای بصری متنوع و گسترش ظرفیت خلاقانه طراح به کار می‌رود. فلسفه آموزشی ما بر تعادل میان مهارت انسانی و توانایی فناوری استوار است؛ به‌گونه‌ای که ابزارهای دیجیتال و الگوریتم‌های هوشمند در خدمت شناخت فرم، رنگ، تناسبات و زیبایی‌شناسی طراح قرار می‌گیرند.</p>
-            </details>
-          </section>
         </div>
       </div>
     </div>
@@ -1113,5 +1080,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script src="nav-menu.js"></script>
 </body>
 </html>

@@ -1,0 +1,959 @@
+/* ==========================================================================
+   MODESHAHR — Editorial Subpages Layer (courses, advantages, students, faq)
+   - Exact v1 tall sculptural shapes (arch, octagon, teardrop, medallion)
+     upgraded with style.css's 3D sunken bevel walls (wall-layer-1/2/3)
+     and recessed inner cavity shadow!
+   - Sticky scroll snap on courses & advantages; standard scroll on faq
+   - Exact fading-glow golden line (NO tip dot) wrapping around shape perimeters
+   - Exact obsidian-gold .site-footer from style.css
+   ========================================================================== */
+
+html.flow-html {
+  height: auto !important;
+  min-height: 100% !important;
+  overflow-x: clip !important;
+  overflow-y: auto !important;
+  overscroll-behavior: auto !important;
+  background-color: #EFE9DF;
+}
+
+body.flow-page {
+  height: auto !important;
+  min-height: 100% !important;
+  overflow: visible !important;
+  overscroll-behavior: auto !important;
+  user-select: text !important;
+  background-color: #EFE9DF;
+  color: #182422;
+}
+
+html.sticky-snap-html {
+  scroll-snap-type: none;
+}
+
+body.flow-page .site-footer {
+  position: relative !important;
+  transform: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 15;
+}
+
+.flow-main {
+  position: relative;
+  padding-top: 56px;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+/* Continuous Fading-Glow Golden Line (EXACT match to index.html — NO tip dot) */
+.flow-gold-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+
+html.sticky-snap-html .flow-gold-layer {
+  z-index: 2;
+}
+
+.flow-gold-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Hero & Breadcrumb */
+.flow-hero {
+  position: relative;
+  z-index: 4;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: clamp(2.4rem, 5vw, 4rem) clamp(1rem, 3vw, 2.2rem) clamp(1.8rem, 3.5vw, 2.8rem);
+  text-align: center;
+  scroll-snap-align: start;
+}
+
+.flow-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  color: #425451;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(24, 90, 89, 0.16);
+  padding: 0.26rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 1.2rem;
+}
+
+.flow-breadcrumb a {
+  color: #185A59;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.flow-eyebrow {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  color: #9A7B1F;
+  margin-bottom: 0.6rem;
+  direction: ltr;
+}
+
+.flow-hero-title {
+  margin: 0 auto 0.9rem;
+  max-width: 820px;
+  font-size: clamp(1.85rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.32;
+  color: #0E3B3A;
+}
+
+.flow-hero-lead {
+  margin: 0 auto 1.4rem;
+  max-width: 740px;
+  font-size: clamp(0.95rem, 1.3vw, 1.08rem);
+  color: #425451;
+  line-height: 1.85;
+}
+
+.flow-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-bottom: 0.4rem;
+}
+
+.flow-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  background: rgba(24, 90, 89, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  color: #0E3B3A;
+  font-size: 0.81rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.flow-hero-pill:hover {
+  background: #185A59;
+  color: #EFE9DF;
+  border-color: #D4AF37;
+}
+
+.flow-gold-rule {
+  width: min(260px, 60%);
+  height: 2px;
+  margin: 1.5rem auto 0;
+  background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+  position: relative;
+}
+
+.flow-gold-rule::after {
+  content: "✦";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #EFE9DF;
+  color: #D4AF37;
+  padding: 0 0.55rem;
+  font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   Sticky Editorial Stages + EXACT v1 Shapes WITH 3D Sunken Depth Walls
+   ========================================================================== */
+.sp-stages-wrap {
+  position: relative;
+  z-index: 4;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 1rem clamp(1rem, 3vw, 2.2rem) 4.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(3.4rem, 6.5vw, 5.6rem);
+}
+
+.sp-stage-block {
+  display: grid;
+  grid-template-columns: minmax(300px, 410px) minmax(0, 1fr);
+  gap: clamp(2rem, 4.2vw, 3.6rem);
+  align-items: center;
+  scroll-margin-top: 74px;
+  scroll-snap-align: start;
+  min-height: min(76vh, 660px);
+  padding: 1.2rem 0;
+}
+
+.sp-stage-block.is-reversed {
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 410px);
+}
+
+.sp-stage-block.is-reversed .sp-shape-col {
+  order: 2;
+}
+
+.sp-stage-block.is-reversed .sp-content-col {
+  order: 1;
+}
+
+.sp-shape-col {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* EXACT v1 tall shapes (4 / 4.75) + style.css 3D sunken stone bevel walls! */
+.sp-v1-mold {
+  width: min(368px, 100%) !important;
+  height: auto !important;
+  aspect-ratio: 4 / 4.75 !important;
+  position: relative;
+  transform-style: preserve-3d;
+  overflow: hidden;
+  background: linear-gradient(145deg, #D5CFC2 0%, #E7E1D5 55%, #F6F2EA 100%);
+  box-shadow:
+    0 18px 42px rgba(15, 45, 43, 0.2),
+    0 2px 0 rgba(255, 255, 255, 0.9);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.sp-v1-mold:hover {
+  box-shadow:
+    0 24px 52px rgba(15, 45, 43, 0.28),
+    0 2px 0 rgba(255, 255, 255, 0.92);
+}
+
+/* v1 Shape 1: Tall Architectural Arch */
+.sp-v1-arch,
+.sp-v1-arch .arch-inward-wall,
+.sp-v1-arch .arch-inner-cavity {
+  border-radius: 210px 210px 26px 26px !important;
+  clip-path: none !important;
+}
+
+/* v1 Shape 2: Tall Chamfered Jewel Octagon */
+.sp-v1-octagon,
+.sp-v1-octagon .arch-inward-wall,
+.sp-v1-octagon .arch-inner-cavity {
+  border-radius: 0 !important;
+  clip-path: polygon(16% 0%, 84% 0%, 100% 14%, 100% 86%, 84% 100%, 16% 100%, 0% 86%, 0% 14%) !important;
+}
+
+/* v1 Shape 3: Tall Couture Teardrop / Leaf */
+.sp-v1-teardrop,
+.sp-v1-teardrop .arch-inward-wall,
+.sp-v1-teardrop .arch-inner-cavity {
+  border-radius: 50% 50% 50% 18% / 44% 44% 56% 18% !important;
+  clip-path: none !important;
+}
+
+/* v1 Shape 4: Tall Sculpted Medallion */
+.sp-v1-star,
+.sp-v1-star .arch-inward-wall,
+.sp-v1-star .arch-inner-cavity {
+  border-radius: 46px 14px 46px 14px !important;
+  clip-path: none !important;
+}
+
+.sp-v1-mold .arch-inner-cavity {
+  opacity: 1 !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1.6rem 1.8rem !important;
+}
+
+.sp-3d-inner-content {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #EFE9DF;
+}
+
+.sp-shape-crest {
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: #F3DC8B;
+  padding: 0.22rem 0.72rem;
+  border: 1px solid rgba(212, 175, 55, 0.58);
+  border-radius: 999px;
+  margin-bottom: 0.85rem;
+  direction: ltr;
+  background: rgba(10, 32, 31, 0.35);
+}
+
+.sp-shape-num {
+  font-size: clamp(1.75rem, 2.7vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: #F3DC8B;
+  margin-bottom: 0.5rem;
+}
+
+.sp-shape-title {
+  margin: 0 0 0.65rem;
+  font-size: clamp(1.12rem, 1.65vw, 1.38rem);
+  font-weight: 800;
+  line-height: 1.42;
+  color: #FFFFFF;
+}
+
+.sp-shape-desc {
+  margin: 0 0 1rem;
+  font-size: 0.86rem;
+  color: rgba(239, 233, 223, 0.92);
+  line-height: 1.75;
+  max-width: 28ch;
+}
+
+.sp-shape-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.42rem;
+}
+
+.sp-shape-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.22rem 0.66rem;
+  border-radius: 999px;
+  background: rgba(212, 175, 55, 0.2);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  color: #F3DC8B;
+}
+
+/* Content Card beside the 3D Shape */
+.sp-content-col {
+  background: rgba(247, 243, 236, 0.95);
+  border: 1px solid rgba(24, 90, 89, 0.16);
+  border-top: 3px solid #D4AF37;
+  border-radius: 24px;
+  padding: clamp(1.4rem, 3vw, 2.2rem);
+  box-shadow: 0 22px 50px rgba(14, 59, 58, 0.11);
+  position: relative;
+  z-index: 8;
+}
+
+.sp-content-eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #9A7B1F;
+  margin-bottom: 0.4rem;
+  direction: ltr;
+}
+
+.sp-content-heading {
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.25rem, 2.1vw, 1.65rem);
+  font-weight: 800;
+  color: #0E3B3A;
+  line-height: 1.42;
+}
+
+.sp-content-text {
+  margin: 0 0 1.2rem;
+  font-size: 0.95rem;
+  color: #425451;
+  line-height: 1.85;
+}
+
+.sp-subcards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.9rem;
+  margin: 1.1rem 0;
+}
+
+.sp-subcard {
+  background: #FFFFFF;
+  border: 1px solid rgba(24, 90, 89, 0.14);
+  border-radius: 16px;
+  padding: 1rem 1.05rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.sp-subcard:hover {
+  border-color: #D4AF37;
+  transform: translateY(-2px);
+}
+
+.sp-subcard-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.sp-subcard-title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #0E3B3A;
+}
+
+.sp-subcard-badge {
+  font-size: 0.71rem;
+  font-weight: 700;
+  color: #7D6217;
+  background: rgba(212, 175, 55, 0.18);
+  border: 1px solid rgba(212, 175, 55, 0.42);
+  padding: 0.14rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.sp-subcard p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: #425451;
+  line-height: 1.75;
+}
+
+.sp-syllabus-list {
+  list-style: none;
+  margin: 0.65rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.sp-syllabus-list li {
+  position: relative;
+  padding-inline-start: 1.2rem;
+  font-size: 0.85rem;
+  color: #182422;
+  line-height: 1.65;
+}
+
+.sp-syllabus-list li::before {
+  content: "✦";
+  position: absolute;
+  inset-inline-start: 0;
+  color: #D4AF37;
+  font-size: 0.72rem;
+  top: 0.1rem;
+}
+
+.sp-stage-actions {
+  margin-top: 1.3rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.sp-btn-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.58rem 1.25rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #D4AF37 0%, #F3DC8B 100%);
+  color: #142220;
+  border: 1px solid rgba(24, 90, 89, 0.35);
+  font-weight: 800;
+  font-size: 0.85rem;
+  text-decoration: none;
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.32);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sp-btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.46);
+}
+
+.sp-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1.15rem;
+  border-radius: 999px;
+  background: transparent;
+  color: #185A59;
+  border: 1px solid rgba(24, 90, 89, 0.35);
+  font-weight: 700;
+  font-size: 0.83rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.sp-btn-ghost:hover {
+  background: rgba(24, 90, 89, 0.08);
+  border-color: #D4AF37;
+}
+
+/* ==========================================================================
+   Student Portfolio Gallery — Clean Dual Luxury Frames + Student Nameplates
+   ========================================================================== */
+.student-gallery-section {
+  position: relative;
+  z-index: 4;
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 0.5rem clamp(1rem, 3vw, 2.2rem) 4.2rem;
+}
+
+.student-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(540px, 100%), 1fr));
+  gap: clamp(1.6rem, 3vw, 2.4rem);
+}
+
+.student-work-card {
+  background: linear-gradient(165deg, #164B4A 0%, #0D2F2E 100%);
+  border: 2px solid rgba(212, 175, 55, 0.72);
+  border-radius: 26px;
+  padding: 1.15rem;
+  box-shadow: 0 22px 50px rgba(13, 47, 46, 0.22), inset 0 0 0 1px rgba(243, 220, 139, 0.16);
+  color: #EFE9DF;
+  position: relative;
+  scroll-margin-top: 76px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.student-work-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 60px rgba(13, 47, 46, 0.3), 0 0 0 1px #D4AF37;
+}
+
+.dual-frame-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+  flex-wrap: wrap;
+}
+
+.dual-frame-title-wrap {
+  min-width: 0;
+  flex: 1 1 240px;
+}
+
+.dual-frame-eyebrow {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #F3DC8B;
+  direction: ltr;
+  text-align: right;
+}
+
+.dual-frame-title {
+  margin: 0.15rem 0 0;
+  font-size: 1.03rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.45;
+}
+
+.student-nameplate {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.34rem 0.92rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #D4AF37 0%, #F3DC8B 100%);
+  color: #142220;
+  font-size: 0.82rem;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.32);
+}
+
+.student-nameplate-role {
+  font-size: 0.72rem;
+  font-weight: 700;
+  opacity: 0.82;
+}
+
+.dual-frame-stage {
+  position: relative;
+  background: #EFE9DF;
+  border-radius: 18px;
+  padding: 10px;
+  border: 2px solid #D4AF37;
+  box-shadow: inset 0 0 0 1px rgba(24, 90, 89, 0.16);
+}
+
+.dual-frame-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  position: relative;
+}
+
+.dual-frame-split::after {
+  content: "✦";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #185A59;
+  color: #D4AF37;
+  border: 1.5px solid #D4AF37;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  z-index: 4;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+}
+
+.dual-pane {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #FAF7F2;
+  aspect-ratio: 4 / 5;
+  cursor: zoom-in;
+  border: 1px solid rgba(24, 90, 89, 0.16);
+}
+
+.dual-pane.is-wide {
+  aspect-ratio: 4 / 3.2;
+}
+
+.dual-pane img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #FAF7F2;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.dual-pane:hover img {
+  transform: scale(1.035);
+}
+
+.dual-pane-badge {
+  position: absolute;
+  bottom: 8px;
+  inset-inline-start: 8px;
+  padding: 0.2rem 0.64rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+
+.dual-pane-badge.is-design {
+  background: rgba(24, 90, 89, 0.9);
+  color: #EFE9DF;
+  border: 1px solid rgba(212, 175, 55, 0.6);
+}
+
+.dual-pane-badge.is-ai {
+  background: rgba(212, 175, 55, 0.94);
+  color: #142220;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+}
+
+.dual-frame-single {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #FAF7F2;
+  aspect-ratio: 16 / 11;
+  cursor: zoom-in;
+  position: relative;
+  border: 1px solid rgba(24, 90, 89, 0.16);
+}
+
+.dual-frame-single img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.dual-sub-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.dual-mini-btn {
+  font-family: inherit;
+  font-size: 0.73rem;
+  font-weight: 700;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  background: rgba(255, 255, 255, 0.08);
+  color: #EFE9DF;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.dual-mini-btn.is-active,
+.dual-mini-btn:hover {
+  background: linear-gradient(135deg, #D4AF37 0%, #F3DC8B 100%);
+  color: #142220;
+}
+
+.dual-frame-caption {
+  margin: 0.85rem 0 0;
+  font-size: 0.85rem;
+  color: rgba(239, 233, 223, 0.88);
+  line-height: 1.75;
+}
+
+/* ==========================================================================
+   FAQ Page — Clean Accordion (Standard Scroll, Exact Site Style)
+   ========================================================================== */
+.faq-wrap {
+  position: relative;
+  z-index: 4;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0.5rem clamp(1rem, 3vw, 2.2rem) 4.2rem;
+}
+
+.faq-category-section {
+  margin-bottom: 2.3rem;
+  scroll-margin-top: 76px;
+}
+
+.faq-cat-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: #0E3B3A;
+  margin: 0 0 1rem;
+}
+
+.faq-cat-heading::before {
+  content: "✦";
+  color: #D4AF37;
+}
+
+.faq-accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.faq-item {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(24, 90, 89, 0.18);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-item[open] {
+  border-color: #D4AF37;
+  box-shadow: 0 12px 30px rgba(24, 90, 89, 0.11);
+}
+
+.faq-question {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.05rem 1.25rem;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #0E3B3A;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question::after {
+  content: "+";
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(24, 90, 89, 0.1);
+  color: #185A59;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.faq-item[open] .faq-question::after {
+  content: "−";
+  background: #185A59;
+  color: #F3DC8B;
+}
+
+.faq-answer {
+  padding: 0.85rem 1.25rem 1.15rem;
+  font-size: 0.93rem;
+  color: #425451;
+  border-top: 1px solid rgba(24, 90, 89, 0.08);
+  line-height: 1.85;
+}
+
+.faq-answer p {
+  margin: 0;
+}
+
+/* Lightbox Modal */
+.sp-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 99990;
+  background: rgba(11, 28, 27, 0.9);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.sp-lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.sp-lightbox-card {
+  width: min(920px, 100%);
+  max-height: 92vh;
+  background: #102B2A;
+  border: 2px solid #D4AF37;
+  border-radius: 22px;
+  padding: 1rem 1.15rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  color: #EFE9DF;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+}
+
+.sp-lightbox-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.sp-lightbox-close {
+  font-family: inherit;
+  background: linear-gradient(135deg, #D4AF37 0%, #F3DC8B 100%);
+  color: #142220;
+  border: none;
+  border-radius: 999px;
+  padding: 0.32rem 0.95rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.sp-lightbox-img-wrap {
+  background: #FAF7F2;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 68vh;
+}
+
+.sp-lightbox-img-wrap img {
+  max-width: 100%;
+  max-height: 68vh;
+  object-fit: contain;
+  display: block;
+}
+
+.sp-lightbox-caption h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.02rem;
+  color: #FFFFFF;
+}
+
+.sp-lightbox-caption p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: rgba(239, 233, 223, 0.86);
+}
+
+@media (max-width: 860px) {
+  .flow-main {
+    padding-top: 90px;
+  }
+  .sp-stage-block,
+  .student-work-card,
+  .faq-category-section {
+    scroll-margin-top: 96px;
+  }
+}
+
+@media (max-width: 960px) {
+  .sp-stage-block,
+  .sp-stage-block.is-reversed {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .sp-stage-block.is-reversed .sp-shape-col,
+  .sp-stage-block.is-reversed .sp-content-col {
+    order: initial;
+  }
+  .sp-shape-col {
+    position: relative;
+    top: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .dual-frame-split {
+    grid-template-columns: 1fr;
+  }
+  .dual-frame-split::after {
+    display: none;
+  }
+}

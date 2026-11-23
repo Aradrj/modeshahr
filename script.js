@@ -1594,15 +1594,12 @@ var Geom = (function () {
     if (interiorOpen) closeShapeInterior();
     if (lightboxOpen) closePhotoLightbox();
     const clampedTarget = clamp(stepNumber, 0, MAX_STEP);
-    if (Math.abs(clampedTarget - currentPos) < 0.05 && !navQuickJump) return;
-
-    navQuickJump = {
-      target: clampedTarget,
-      startTime: performance.now(),
-      duration: 380,
-      switched: false
-    };
-    startLoopIfNeeded();
+    tween = null;
+    navQuickJump = null;
+    currentPos = clampedTarget;
+    targetStep = clampedTarget;
+    settleLockUntil = 0;
+    renderSceneAt(currentPos, true);
   }
 
   function handleScrollCommand(dir) {
@@ -2283,6 +2280,7 @@ var Geom = (function () {
     'wheel',
     function (e) {
       if (interiorOpen || lightboxOpen || cameraDiveAnim) return;
+      if ((e.target && e.target.closest && e.target.closest('[data-nav-more-dropdown]')) || document.querySelector('[data-nav-more-dropdown].is-open')) return;
       const now = performance.now();
       const gap = now - lastWheelTime;
       const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? getCanvasSize().h : 1;
@@ -2331,7 +2329,10 @@ var Geom = (function () {
     'touchstart',
     function (e) {
       if (interiorOpen || lightboxOpen || cameraDiveAnim) { touchIgnore = true; return; }
-      touchIgnore = !!(siteNavbar && e.target && siteNavbar.contains(e.target));
+      touchIgnore = !!(
+        (siteNavbar && e.target && siteNavbar.contains(e.target)) ||
+        (e.target && e.target.closest && e.target.closest('[data-nav-more-dropdown]'))
+      );
       if (touchIgnore) return;
       if (e.touches && e.touches.length > 0) {
         touchStartY = e.touches[0].clientY;

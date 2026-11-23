@@ -762,8 +762,31 @@ body {
    واکنش‌گرایی برای تبلت و موبایل
    ========================================================================== */
 @media (max-width: 900px) {
+  .site-navbar {
+    height: auto;
+    min-height: var(--nav-height);
+    padding: 0.32rem 0.65rem;
+  }
+  .navbar-inner {
+    flex-wrap: wrap;
+    row-gap: 0.25rem;
+  }
+  .navbar-start-group {
+    order: 1;
+  }
+  .navbar-meta-group {
+    order: 2;
+  }
+  .navbar-nav {
+    order: 3;
+    flex: 0 0 100%;
+    width: 100%;
+    border-top: 1px solid rgba(212, 175, 55, 0.16);
+    padding-top: 0.2rem;
+  }
   .navbar-lms-cta {
-    display: none;
+    font-size: 0.62rem;
+    padding: 0.2rem 0.56rem;
   }
 
   .footer-top-row {
@@ -819,7 +842,8 @@ body {
 
 .gyro-enable-btn {
   position: absolute;
-  left: clamp(2.6rem, 6vw, 3.8rem);
+  right: clamp(1rem, 4vw, 2.2rem);
+  left: auto;
   bottom: clamp(1rem, 3.2dvh, 2rem);
   z-index: 20;
   padding: 0.46rem 0.9rem;
@@ -842,4 +866,11 @@ body {
   opacity: 1;
   pointer-events: auto;
   visibility: visible;
+}
+
+.gyro-enable-btn.is-active {
+  background: linear-gradient(135deg, #D4AF37 0%, #F3DC8B 100%);
+  color: #142220;
+  border-color: #D4AF37;
+  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.42);
 }

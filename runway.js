@@ -962,7 +962,11 @@
   function updateGyroBtnVisibility(step) {
     if (!gyroEnableBtn) return;
     const onModel = step >= 2 && step <= 5;
-    gyroEnableBtn.classList.toggle('is-visible', onModel && orbit.needsIOSPermission && !orbit.gyroGranted);
+    const isMobileLike = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0) || (window.innerWidth <= 960);
+    const hasSensorApi = (typeof window.DeviceOrientationEvent !== 'undefined') || (typeof window.DeviceMotionEvent !== 'undefined');
+    gyroEnableBtn.classList.toggle('is-visible', onModel && isMobileLike && hasSensorApi);
+    gyroEnableBtn.classList.toggle('is-active', !!orbit.gyroGranted);
+    gyroEnableBtn.textContent = orbit.gyroGranted ? '✦ جایروسکوپ فعال' : '✦ فعال‌سازی جایروسکوپ';
   }
 
   function syncUI(step) {
@@ -1111,34 +1115,78 @@
     orbit.targetX = 0; orbit.targetY = 0; ensureLoopRunning();
   }, { passive: true });
 
+  let gyroBaseBeta = null;
+  let gyroBaseGamma = null;
+  let gyroOrientationFired = false;
+
   function onDeviceOrientation(e) {
-    if (e.gamma === null || e.beta === null) return;
+    if (e.gamma === null || e.beta === null || !orbit.gyroGranted) return;
+    gyroOrientationFired = true;
     orbit.gyroAvailable = true;
-    orbit.gyroGranted = true;
-    updateGyroBtnVisibility(targetStep);
-    orbit.targetX = clamp(e.gamma / 28, -1, 1);
-    orbit.targetY = clamp((e.beta - 50) / 28, -1, 1);
+    if (gyroBaseBeta === null) gyroBaseBeta = e.beta;
+    if (gyroBaseGamma === null) gyroBaseGamma = e.gamma;
+    const dGamma = e.gamma - gyroBaseGamma;
+    const dBeta = e.beta - gyroBaseBeta;
+    orbit.targetX = clamp(dGamma / 24, -1, 1);
+    orbit.targetY = clamp(dBeta / 24, -1, 1);
     if (getSpotlightFocus(currentPos) > 0.05) ensureLoopRunning();
   }
 
+  function onDeviceMotionFallback(e) {
+    if (gyroOrientationFired || !orbit.gyroGranted) return;
+    const acc = e.accelerationIncludingGravity;
+    if (!acc || acc.x === null || acc.y === null) return;
+    orbit.gyroAvailable = true;
+    orbit.targetX = clamp(acc.x / 5.5, -1, 1);
+    orbit.targetY = clamp((acc.y - 5.5) / 5.5, -1, 1);
+    if (getSpotlightFocus(currentPos) > 0.05) ensureLoopRunning();
+  }
+
+  function attachGyroListeners() {
+    gyroBaseBeta = null;
+    gyroBaseGamma = null;
+    gyroOrientationFired = false;
+    orbit.gyroGranted = true;
+    window.addEventListener('deviceorientation', onDeviceOrientation, { passive: true });
+    window.addEventListener('deviceorientationabsolute', onDeviceOrientation, { passive: true });
+    window.addEventListener('devicemotion', onDeviceMotionFallback, { passive: true });
+    updateGyroBtnVisibility(targetStep);
+  }
+
+  function detachGyroListeners() {
+    orbit.gyroGranted = false;
+    orbit.targetX = 0;
+    orbit.targetY = 0;
+    window.removeEventListener('deviceorientation', onDeviceOrientation);
+    window.removeEventListener('deviceorientationabsolute', onDeviceOrientation);
+    window.removeEventListener('devicemotion', onDeviceMotionFallback);
+    updateGyroBtnVisibility(targetStep);
+    ensureLoopRunning();
+  }
+
   function initGyroscope() {
-    if (typeof window.DeviceOrientationEvent === 'undefined') return;
-    if (typeof window.DeviceOrientationEvent.requestPermission === 'function') {
+    if (typeof window.DeviceOrientationEvent === 'undefined' && typeof window.DeviceMotionEvent === 'undefined') return;
+    if (typeof window.DeviceOrientationEvent !== 'undefined' && typeof window.DeviceOrientationEvent.requestPermission === 'function') {
       orbit.needsIOSPermission = true;
-      if (gyroEnableBtn) {
-        gyroEnableBtn.addEventListener('click', function () {
+    }
+    if (gyroEnableBtn) {
+      gyroEnableBtn.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        if (orbit.gyroGranted) {
+          detachGyroListeners();
+          return;
+        }
+        if (typeof window.DeviceOrientationEvent !== 'undefined' && typeof window.DeviceOrientationEvent.requestPermission === 'function') {
           window.DeviceOrientationEvent.requestPermission()
             .then(function (st) {
-              if (st === 'granted') {
-                orbit.gyroGranted = true;
-                updateGyroBtnVisibility(targetStep);
-                window.addEventListener('deviceorientation', onDeviceOrientation, { passive: true });
-              }
-            }).catch(function () {});
-        });
-      }
-    } else {
-      window.addEventListener('deviceorientation', onDeviceOrientation, { passive: true });
+              if (st === 'granted') attachGyroListeners();
+            })
+            .catch(function () {});
+        } else {
+          attachGyroListeners();
+        }
+      });
     }
   }
 
@@ -1151,6 +1199,7 @@
   }
 
   window.addEventListener('wheel', function (e) {
+    if ((e.target && e.target.closest && e.target.closest('[data-nav-more-dropdown]')) || document.querySelector('[data-nav-more-dropdown].is-open')) return;
     const now = performance.now();
     const gap = now - lastWheelTime;
     const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? viewH : 1;
@@ -1175,6 +1224,7 @@
   window.addEventListener('touchstart', function (e) {
     touchIgnore = !!(
       (siteNavbar && e.target && siteNavbar.contains(e.target)) ||
+      (e.target && e.target.closest && e.target.closest('[data-nav-more-dropdown]')) ||
       (garmentBlurWidget && e.target && garmentBlurWidget.contains(e.target)) ||
       (gyroEnableBtn && e.target && gyroEnableBtn.contains(e.target))
     );

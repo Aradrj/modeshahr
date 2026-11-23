@@ -1,0 +1,247 @@
+/* ==========================================================================
+   MODESHAHR — Shared Right-Side Three-Dot Menu (Portal Dropdown)
+   Works reliably across all 7 pages (light parchment & dark runway navbars)
+   ========================================================================== */
+
+.site-navbar,
+.bb-topbar {
+  overflow: visible !important;
+}
+
+.navbar-start-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-shrink: 0;
+}
+
+.nav-more-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.nav-more-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(212, 175, 55, 0.78);
+  background: rgba(24, 90, 89, 0.1);
+  color: #185A59;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Dark-theme navbar override (e.g. runway.html) */
+body.runway-dark-nav .nav-more-btn {
+  background: rgba(212, 175, 55, 0.14);
+  color: #F3DC8B;
+  border-color: rgba(212, 175, 55, 0.75);
+}
+
+.nav-more-btn:hover,
+.nav-more-btn[aria-expanded="true"] {
+  background: #185A59;
+  color: #F3DC8B;
+  border-color: #D4AF37;
+  box-shadow: 0 4px 14px rgba(24, 90, 89, 0.3);
+}
+
+.nav-more-btn:focus-visible {
+  outline: 2px solid #D4AF37;
+  outline-offset: 2px;
+}
+
+.nav-more-dots {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 3.5px;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.nav-more-dots span {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: currentColor;
+  display: block;
+}
+
+/* Portal dropdown fixed to viewport so NO parent overflow/filter can ever clip it */
+.nav-more-dropdown {
+  position: fixed;
+  top: 62px;
+  right: 16px;
+  width: min(315px, calc(100vw - 24px));
+  max-height: calc(100vh - 82px);
+  overflow-y: auto;
+  background: rgba(246, 242, 234, 0.985);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1.5px solid rgba(212, 175, 55, 0.75);
+  border-radius: 18px;
+  box-shadow: 0 20px 52px rgba(14, 42, 41, 0.3), 0 0 0 1px rgba(24, 90, 89, 0.08) inset;
+  padding: 0.85rem;
+  z-index: 99999;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-8px) scale(0.98);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+  text-align: right;
+  direction: rtl;
+  font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+}
+
+.nav-more-dropdown.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+.nav-more-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.15rem 0.45rem 0.6rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(24, 90, 89, 0.15);
+}
+
+.nav-more-title {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #185A59;
+}
+
+.nav-more-en {
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #9A7B1F;
+  direction: ltr;
+}
+
+.nav-more-group {
+  margin-bottom: 0.55rem;
+}
+
+.nav-more-group:last-child {
+  margin-bottom: 0;
+}
+
+.nav-more-group-label {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.69rem;
+  font-weight: 700;
+  color: #7D6217;
+  padding: 0.18rem 0.5rem 0.28rem;
+}
+
+.nav-more-group-label::before {
+  content: "✦";
+  color: #D4AF37;
+  font-size: 0.68rem;
+}
+
+.nav-more-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.nav-more-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.52rem 0.68rem;
+  border-radius: 11px;
+  font-family: inherit;
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: #182422;
+  text-decoration: none;
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-align: right;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.nav-more-link:hover {
+  background: rgba(24, 90, 89, 0.09);
+  color: #185A59;
+  border-color: rgba(212, 175, 55, 0.4);
+  transform: translateX(-2px);
+}
+
+.nav-more-link.is-current {
+  background: #185A59;
+  color: #EFE9DF;
+  border-color: rgba(212, 175, 55, 0.72);
+}
+
+.nav-more-link-sub {
+  font-size: 0.68rem;
+  font-weight: 500;
+  opacity: 0.74;
+  white-space: nowrap;
+}
+
+.nav-more-link.is-current .nav-more-link-sub {
+  color: #F3DC8B;
+  opacity: 0.96;
+}
+
+.nav-more-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.48), transparent);
+  margin: 0.45rem 0.25rem;
+}
+
+/* Unified Gold CTA ("سامانه آموزش") enforced identically on ALL 7 pages */
+.navbar-lms-cta {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.82rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #D4AF37 0%, #F3DC8B 100%) !important;
+  color: #142220 !important;
+  font-size: clamp(0.68rem, 0.88vw, 0.78rem);
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1px solid rgba(24, 90, 89, 0.35) !important;
+  box-shadow: 0 3px 10px rgba(212, 175, 55, 0.34);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.navbar-lms-cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px rgba(212, 175, 55, 0.48);
+}
+
+@media (max-width: 640px) {
+  .nav-more-btn {
+    width: 34px;
+    height: 34px;
+  }
+}
