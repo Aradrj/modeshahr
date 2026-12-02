@@ -245,3 +245,109 @@ body.runway-dark-nav .nav-more-btn {
     height: 34px;
   }
 }
+
+/* ==========================================================================
+   Subtle Floating FAQ (?) Button — Bottom-Left, Non-Intrusive Luxury Pill
+   ========================================================================== */
+.faq-float-btn {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 80;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background: rgba(246, 242, 234, 0.76);
+  color: #185A59;
+  border: 1px solid rgba(212, 175, 55, 0.56);
+  box-shadow: 0 6px 18px rgba(14, 42, 41, 0.14);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  opacity: 0.76;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity 0.22s ease, transform 0.22s ease, background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.faq-float-btn:hover,
+.faq-float-btn:focus-visible {
+  opacity: 1;
+  background: #185A59;
+  color: #F6E59B;
+  border-color: #D4AF37;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(14, 42, 41, 0.24);
+  outline: none;
+}
+
+.faq-float-btn:focus-visible {
+  box-shadow: 0 0 0 2.5px #D4AF37, 0 10px 24px rgba(14, 42, 41, 0.24);
+}
+
+body.runway-dark-nav .faq-float-btn {
+  background: rgba(20, 26, 28, 0.62);
+  color: #F3DC8B;
+  border-color: rgba(212, 175, 55, 0.45);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+body.runway-dark-nav .faq-float-btn:hover,
+body.runway-dark-nav .faq-float-btn:focus-visible {
+  background: linear-gradient(135deg, #D4AF37 0%, #F3DC8B 100%);
+  color: #142220;
+  border-color: #F6E59B;
+}
+
+.faq-float-icon {
+  font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1;
+  transform: translateY(1px);
+}
+
+.faq-float-tooltip {
+  position: absolute;
+  left: calc(100% + 9px);
+  top: 50%;
+  transform: translateY(-50%) translateX(-4px);
+  padding: 0.26rem 0.68rem;
+  border-radius: 999px;
+  background: rgba(16, 26, 26, 0.92);
+  color: #F6E59B;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.faq-float-btn:hover .faq-float-tooltip,
+.faq-float-btn:focus-visible .faq-float-tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+@media (max-width: 640px) {
+  .faq-float-btn {
+    left: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    width: 34px;
+    height: 34px;
+    opacity: 0.72;
+  }
+  .faq-float-icon {
+    font-size: 0.94rem;
+  }
+  .faq-float-tooltip {
+    display: none;
+  }
+}

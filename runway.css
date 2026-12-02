@@ -293,7 +293,7 @@ body {
   z-index: 20;
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
+  align-items: flex-start;
   gap: 0.55rem;
   opacity: 0;
   transform: translateY(14px);
@@ -840,37 +840,6 @@ body {
   }
 }
 
-.gyro-enable-btn {
-  position: absolute;
-  right: clamp(1rem, 4vw, 2.2rem);
-  left: auto;
-  bottom: clamp(1rem, 3.2dvh, 2rem);
-  z-index: 20;
-  padding: 0.46rem 0.9rem;
-  border-radius: 999px;
-  background: rgba(24, 30, 32, 0.56);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(212, 175, 55, 0.42);
-  color: var(--gold-soft);
-  font-family: inherit;
-  font-size: 0.74rem;
-  font-weight: 700;
-  cursor: pointer;
-  opacity: 0;
-  pointer-events: none;
-  visibility: hidden;
-  transition: opacity 0.3s ease, visibility 0.3s ease;
-}
-.gyro-enable-btn.is-visible {
-  opacity: 1;
-  pointer-events: auto;
-  visibility: visible;
-}
-
-.gyro-enable-btn.is-active {
-  background: linear-gradient(135deg, #D4AF37 0%, #F3DC8B 100%);
-  color: #142220;
-  border-color: #D4AF37;
-  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.42);
+.garment-blur-widget:not(.is-expanded) .garment-blur-panel {
+  display: none;
 }
